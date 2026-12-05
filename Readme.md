@@ -7,8 +7,7 @@ This repository contains my web development learning journey, including frontend
 ### Frontend
 - HTML5
 - CSS3
-- JavaScript
-- React (Learning)
+- JavaScript (learning)
 
 ### Backend
 - Python
@@ -21,11 +20,11 @@ To strengthen my web development fundamentals through consistent learning, hands
 
 ## 📈 Progress
 
-- [x] HTML fundamentals
-- [x] CSS fundamentals
-- [x] JavaScript basics
+- [Completed] HTML fundamentals
+- [Completed] CSS fundamentals
+- [In progress] JavaScript 
 - [ ] React
-- [ ] FastAPI course
+- [In progress] FastAPI 
 - [ ] Backend projects
 
 ---
