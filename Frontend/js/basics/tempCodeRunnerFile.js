@@ -1,1 +1,2 @@
-hello()
+user.username ="sam"
+user.welcomeMessage()
