@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Documentry</title>
+</head>
+<body style="background-color: #121212 ;color: white;">
+  <h1> heelo</h1>
+</body>
+<script>
+  const div = document.createElement('div')
+  console.log(div);
+  div.className = "main"
+  div.id = Math.round(Math.random() * 10 +1)
+  div.setAttribute("title","hello world")
+  div.style.backgroundColor ="red"
+  div.style.padding = "12px"
+  // div.innerHTML = "documentry"
+  const addtext = document.createTextNode("documentry")
+  console.log(addtext)
+  div.appendChild(addtext)
+
+  document.body.appendChild(div)
+</script>
+</html>

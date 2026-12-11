@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Documentry</title>
+</head>
+<body style= "background-color: #212121; color: white">
+  <ul class="language">
+    <li>js</li>
+  </ul>
+</body>
+<script>
+  function addLanguage (langName) {
+    const li = document.createElement('li')
+    li.innerHTML = `${langName}`
+    document.querySelector('.language').appendChild(li)
+    //append ka yek dikkat hai ki har baar tree travaerse krta hai optimization issue aata hai 
+  }
+  addLanguage("py")
+  addLanguage("cpp")
+  //approach optimised hai yaha traversing nhi hai 
+  function addOptLanguage (langName) {
+    const li = document.createElement('li')
+    li.appendChild(document.createTextNode(langName))
+    document.querySelector('.language').appendChild(li)
+  }
+  addOptLanguage("c")
+
+  //edit
+  const select1 = document.querySelector("li:nth-child(2)")
+  select1.innerHTML = "Mojo"
+  console.log(select1)
+  const newLi = document.createElement('li')
+  newLi.textContent = "Mojo"
+  select1.replaceWith(newLi)
+
+  //edit
+  const firstLang  = document.querySelector("li:first-child")
+  firstLang.outerHTML = '<li>TypeScript</li>'
+
+  //remove
+  const lastLang = document.querySelector("li:last-child")
+  lastLang.remove()
+
+</script>
+
+</html>
