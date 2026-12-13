@@ -16,6 +16,6 @@ form.addEventListener('submit' ,function(e) {
   }
   else{
    const total = (weight / ((height*height)/10000)).toFixed(2);
-   results.innerHTML = total
+   results.innerHTML = total // `<span>${total}</span>`
   }
 })
